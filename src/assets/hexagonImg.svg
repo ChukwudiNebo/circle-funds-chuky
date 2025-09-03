@@ -1,0 +1,28 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="21.5" cy="21.5" r="10.5" fill="#D2DDF6"/>
+<rect x="4.92487" y="9.08105" width="1.86042" height="1.86042" fill="#624686"/>
+<rect width="1.86042" height="9.30208" transform="matrix(1 0 0 -1 4.9248 20.2441)" fill="#624686"/>
+<rect width="1.86042" height="9.30208" transform="matrix(-1 0 0 1 27.2498 9.08105)" fill="#624686"/>
+<rect x="27.2498" y="20.2441" width="1.86042" height="1.86042" transform="rotate(180 27.2498 20.2441)" fill="#624686"/>
+<rect x="6.78519" y="7.2207" width="1.86042" height="1.86042" fill="#624686"/>
+<rect x="10.5059" y="9.08105" width="1.86042" height="1.86042" fill="#624686"/>
+<rect x="21.6689" y="20.2441" width="1.86042" height="1.86042" transform="rotate(180 21.6689 20.2441)" fill="#624686"/>
+<rect width="1.86042" height="1.86042" transform="matrix(-1 0 0 1 21.6689 9.08105)" fill="#624686"/>
+<rect width="1.86042" height="1.86042" transform="matrix(1 0 0 -1 10.5059 20.2441)" fill="#624686"/>
+<rect x="8.64551" y="10.9414" width="1.86042" height="7.44167" fill="#624686"/>
+<rect width="1.86042" height="7.44167" transform="matrix(-1 0 0 1 23.5293 10.9414)" fill="#624686"/>
+<rect width="1.86042" height="1.86042" transform="matrix(1 0 0 -1 6.78516 22.1045)" fill="#624686"/>
+<rect width="1.86042" height="1.86042" transform="matrix(-1 0 0 1 25.3895 7.2207)" fill="#624686"/>
+<rect x="25.3895" y="22.1045" width="1.86042" height="1.86042" transform="rotate(180 25.3895 22.1045)" fill="#624686"/>
+<rect x="8.64551" y="5.36035" width="1.86042" height="1.86042" fill="#624686"/>
+<rect x="12.3662" y="7.2207" width="7.44167" height="1.86042" fill="#624686"/>
+<rect x="19.8086" y="22.1045" width="7.44167" height="1.86042" transform="rotate(180 19.8086 22.1045)" fill="#624686"/>
+<rect x="14.2266" y="12.8018" width="3.72083" height="3.72083" fill="#624686"/>
+<rect width="1.86042" height="1.86042" transform="matrix(1 0 0 -1 8.64551 23.9648)" fill="#624686"/>
+<rect width="1.86042" height="1.86042" transform="matrix(-1 0 0 1 23.5293 5.36035)" fill="#624686"/>
+<rect x="23.5293" y="23.9648" width="1.86042" height="1.86042" transform="rotate(180 23.5293 23.9648)" fill="#624686"/>
+<rect x="10.5059" y="3.5" width="9.30208" height="1.86042" fill="#624686"/>
+<rect width="1.86042" height="1.86042" transform="matrix(1 0 0 -1 10.5059 25.8252)" fill="#624686"/>
+<rect width="1.86042" height="1.86042" transform="matrix(-1 0 0 1 21.6689 3.5)" fill="#624686"/>
+<rect x="21.6689" y="25.8252" width="9.30208" height="1.86042" transform="rotate(180 21.6689 25.8252)" fill="#624686"/>
+</svg>
